@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benji's PCs</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #0f0f0f;
+        color: white;
+    }
+
+    header {
+        background: #111;
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        border-bottom: 2px solid #00ffcc;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        color: #ccc;
+        font-size: 18px;
+    }
+
+    .plans {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        padding: 40px;
+    }
+
+    .plan {
+        background: #1a1a1a;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: center;
+        transition: 0.3s;
+        border: 1px solid #222;
+    }
+
+    .plan:hover {
+        transform: translateY(-5px);
+        border-color: #00ffcc;
+    }
+
+    .price {
+        font-size: 32px;
+        margin: 15px 0;
+        color: #00ffcc;
+    }
+
+    .plan ul {
+        list-style: none;
+        padding: 0;
+        line-height: 1.8;
+        color: #bbb;
+    }
+
+    .contact {
+        background: #111;
+        padding: 40px 20px;
+        text-align: center;
+        border-top: 2px solid #00ffcc;
+    }
+
+    .contact a {
+        color: #00ffcc;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+        color: #777;
+    }
+
+    @media (max-width: 600px) {
+        .hero h1 {
+            font-size: 30px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    BENJI'S PCS
+</header>
+
+<section class="hero">
+    <h1>Custom Gaming PCs Built For Performance</h1>
+    <p>Affordable. Powerful. Built With Precision.</p>
+</section>
+
+<section class="plans">
+
+    <div class="plan">
+        <h2>Starter Build</h2>
+        <div class="price">$800</div>
+        <ul>
+            <li>1080p Gaming Ready</li>
+            <li>16GB RAM</li>
+            <li>1TB SSD</li>
+            <li>Mid-Range GPU</li>
+            <li>Perfect for Fortnite, Apex, COD</li>
+        </ul>
+    </div>
+
+    <div class="plan">
+        <h2>Performance Build</h2>
+        <div class="price">$1,000</div>
+        <ul>
+            <li>High 1080p / Entry 1440p</li>
+            <li>16GB RAM</li>
+            <li>1TB NVMe SSD</li>
+            <li>Strong GPU</li>
+            <li>Great for Streaming + Gaming</li>
+        </ul>
+    </div>
+
+    <div class="plan">
+        <h2>Pro Gamer Build</h2>
+        <div class="price">$1,500</div>
+        <ul>
+            <li>1440p Ultra Settings</li>
+            <li>32GB RAM</li>
+            <li>2TB NVMe SSD</li>
+            <li>High-End GPU</li>
+            <li>Competitive & Content Creation Ready</li>
+        </ul>
+    </div>
+
+    <div class="plan">
+        <h2>Ultimate Beast</h2>
+        <div class="price">$2,000</div>
+        <ul>
+            <li>4K Gaming Capable</li>
+            <li>32GB RAM</li>
+            <li>2TB NVMe SSD</li>
+            <li>Top-Tier GPU</li>
+            <li>Max Settings Everything</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact Benji's PCs</h2>
+    <p>Email: <a href="mailto:benjipcs123@gmail.com">benjipcs123@gmail.com</a></p>
+    <p>Custom orders available upon request.</p>
+</section>
+
+<footer>
+    © 2026 Benji's PCs | Built with passion.
+</footer>
+
+</body>
+</html>
